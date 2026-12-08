@@ -1,0 +1,38 @@
+1:"$Sreact.fragment"
+2:"/floricultura-loja/_next/static/chunks/1cvv2oyvkddxx.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/floricultura-loja/_next/static/chunks/43izqu4d6cvt5.js"
+6:"/floricultura-loja/_next/static/chunks/37tku-koamx9_.js"
+7:"/floricultura-loja/_next/static/chunks/43hhdvqa7v_81.js"
+8:I[36768,["$2","$5","$6","$7"],"default"]
+9:I[42859,["$2"],"Ondinha"]
+b:"/floricultura-loja/_next/static/chunks/3vmsy0hye841p.js"
+c:"DadosLojaProvider"
+d:I[3594,["$2","$b","$6"],"$c"]
+e:I[71335,["$2","$b","$6"],"Topo"]
+f:I[50571,["$2","$b","$6"],"Rodape"]
+10:I[25361,["$2","$b","$6"],"AvisoCarrinho"]
+16:I[97367,["$2"],"OutletBoundary"]
+17:"$Sreact.suspense"
+19:"ViewportBoundary"
+1a:I[97367,["$2"],"$19"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2"],"$1c"]
+1f:I[68027,["$2"],"default",1]
+:HL["/floricultura-loja/_next/static/chunks/1l2qhp5dsoqve.css","style"]
+:HL["/floricultura-loja/_next/static/media/3679aa72a9b9035f-s.p.0h6ig86gwutp4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/floricultura-loja/_next/static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/floricultura-loja/_next/static/media/d5d24d76f75e2625-s.p.1sj2vuw194_rx.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+12:X
+14:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L15",[["$","script","script-0",{"src":"/floricultura-loja/_next/static/chunks/43hhdvqa7v_81.js","async":true,"nonce":"$undefined"}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":false,"v":null}}]]
+13:[["children",{"s":{"n":"slug","t":"d","k":"orquidea-branca-premium","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$12"},"c":"$Q14"}]]
+11:[["children",{"s":"produto","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$12"},"c":"$Q13"}]]
+a:[["children",{"s":"(loja)","h":262656,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/floricultura-loja/_next/static/chunks/3vmsy0hye841p.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/floricultura-loja/_next/static/chunks/37tku-koamx9_.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":[["$","a",null,{"href":"#conteudo","className":"sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded-controle focus:bg-superficie focus:px-3 focus:py-2","children":"Pular para o conteúdo"}],["$","$Le",null,{}],["$","main",null,{"id":"conteudo","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L8",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Lf",null,{}],["$","$L10",null,{}]]}]]}],"p":false,"v":null},"c":"$Q11"}]]
+0:{"P":null,"c":["","produto","orquidea-branca-premium",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/floricultura-loja/_next/static/chunks/1l2qhp5dsoqve.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/floricultura-loja/_next/static/chunks/1cvv2oyvkddxx.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"pt-BR","className":"shTfkG_variable s8BzDG_variable j_oe6q_variable","children":["$","body",null,{"className":"min-h-dvh antialiased","children":[["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L8",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L9",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":"$L1b"}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":"$L1e"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/floricultura-loja/_next/static/chunks/1l2qhp5dsoqve.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"o85NkaVifrnJGk4-MKd-c"}
+20:I[91358,["$2","$b","$6","$7"],"PaginaProduto"]
+12:C
+15:["$","$L20",null,{"slug":"orquidea-branca-premium"}]
+1b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#fffaf6"}]]
+18:null
+1e:[["$","title","0",{"children":"Floricultura Rosa Linda — flores entregues em Barra de São Francisco"}],["$","meta","1",{"name":"description","content":"Buquês, arranjos, cestas e orquídeas em Barra de São Francisco/ES. Escolha no site e confirme pelo WhatsApp."}]]
